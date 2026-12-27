@@ -88,6 +88,10 @@ ditto-code --keep-mcp github,notes setup-claude
 
 Until 0.5.0 this project was called understudy. For one release the `understudy` command still runs it and says it has a new name, `import understudy` still works, and models named `understudy/*` are still read as rungs. Rename them with `ollama cp understudy/<model> ditto-code/<model>` (it shares the weights on disk) and then `ollama rm understudy/<model>`.
 
+## Related projects
+
+- [claude-ops](https://github.com/drkostas/claude-ops) finds, starts and messages Claude Code chats, for people who run many of them on one machine.
+
 ## License
 
 MIT
